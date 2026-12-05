@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:08:43+00:00",
+  "generatedAt": "2026-12-05T03:42:57+00:00",
   "marketTimezone": "America/New_York",
   "source": {
     "name": "Nasdaq",
@@ -21,27 +21,19 @@
       "currency": "USD",
       "priceBasis": "unadjusted daily close",
       "latestClose": {
-        "date": "2026-12-03",
-        "price": 424.76
+        "date": "2026-12-04",
+        "price": 410.65
       },
       "quote": {
-        "price": 416.78,
-        "asOf": "2026-12-04T06:08:00-05:00",
-        "timestampPrecision": "minute",
-        "marketStatus": "Pre-Market",
-        "isRealTime": true,
-        "netChange": -7.98,
-        "percentChange": -0.0188
+        "price": 410.5,
+        "asOf": "2026-12-04",
+        "timestampPrecision": "date",
+        "marketStatus": "Closed",
+        "isRealTime": false,
+        "netChange": -14.26,
+        "percentChange": -0.0336
       },
       "history": [
-        {
-          "date": "2025-10-10",
-          "open": 436.54,
-          "high": 443.13,
-          "low": 411.45,
-          "close": 413.49,
-          "volume": 112107900
-        },
         {
           "date": "2025-10-13",
           "open": 423.53,
@@ -2345,6 +2337,14 @@
           "low": 418.08,
           "close": 424.76,
           "volume": 25044440
+        },
+        {
+          "date": "2026-12-04",
+          "open": 420.305,
+          "high": 424.57,
+          "low": 408.35,
+          "close": 410.65,
+          "volume": 31365760
         }
       ]
     },
@@ -2358,17 +2358,17 @@
       "currency": "USD",
       "priceBasis": "unadjusted daily close",
       "latestClose": {
-        "date": "2026-12-03",
-        "price": 138.74
+        "date": "2026-12-04",
+        "price": 132.01
       },
       "quote": {
-        "price": 135.33,
-        "asOf": "2026-12-04T06:08:00-05:00",
-        "timestampPrecision": "minute",
-        "marketStatus": "Pre-Market",
-        "isRealTime": true,
-        "netChange": -3.41,
-        "percentChange": -0.0246
+        "price": 132.02,
+        "asOf": "2026-12-04",
+        "timestampPrecision": "date",
+        "marketStatus": "Closed",
+        "isRealTime": false,
+        "netChange": -6.72,
+        "percentChange": -0.0484
       },
       "history": [
         {
@@ -3338,6 +3338,14 @@
           "low": 137.71,
           "close": 138.74,
           "volume": 68760780
+        },
+        {
+          "date": "2026-12-04",
+          "open": 136.11,
+          "high": 137.68,
+          "low": 130.69,
+          "close": 132.01,
+          "volume": 71974550
         }
       ]
     }
