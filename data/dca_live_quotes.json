@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T06:15:44+00:00",
+  "marketTimezone": "America/New_York",
+  "source": {
+    "name": "Nasdaq",
+    "type": "intraday last-sale snapshot",
+    "terms": "Displayed for personal decision support; verify prices with a broker."
+  },
+  "symbols": {
+    "TSLA": {
+      "price": 349.08,
+      "asOf": "2026-12-11",
+      "timestampPrecision": "date",
+      "marketStatus": "Closed",
+      "isRealTime": false,
+      "netChange": 1.21,
+      "percentChange": 0.0035
+    },
+    "SPCX": {
+      "price": 144.88,
+      "asOf": "2026-12-11",
+      "timestampPrecision": "date",
+      "marketStatus": "Closed",
+      "isRealTime": false,
+      "netChange": 5.66,
+      "percentChange": 0.0407
+    }
+  }
+}
